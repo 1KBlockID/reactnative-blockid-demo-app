@@ -93,3 +93,6 @@ example/.DS_Store
 
 # npm registry auth (may contain JFrog token) — never commit
 .npmrc
+
+# root uses yarn (yarn.lock); npm lockfile is not used here
+/package-lock.json

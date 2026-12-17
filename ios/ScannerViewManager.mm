@@ -26,7 +26,7 @@ RCT_EXPORT_MODULE(RNTScannerView)
 - (UIView *)view
 {
     UIView *view =[[UIView alloc] init];
-    view.backgroundColor = [UIColor yellowColor];
+    view.backgroundColor = [UIColor blackColor];
     view.tag = 10;
     BlockIdWrapper *wrapper = [[BlockIdWrapper alloc] init];
     UIView *scannerView = (UIView *)[wrapper bidScannerView];
